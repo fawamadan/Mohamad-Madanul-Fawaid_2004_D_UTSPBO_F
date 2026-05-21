@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.AssemblyInfo.cs
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\bin\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.exe
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\bin\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.deps.json
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\bin\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.runtimeconfig.json
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\bin\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.dll
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\bin\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.pdb
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.dll
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\refint\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.dll
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.pdb
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.genruntimeconfig.cache
+C:\Users\USER\source\repos\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\Mohamad Madanul Fawaid_2004_D_UTSPBO_F\obj\Debug\net10.0\ref\Mohamad Madanul Fawaid_2004_D_UTSPBO_F.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Mohamad Madanul Fawaid_2004_D_UTSPBO_F/1.0.0": {
+        "runtime": {
+          "Mohamad Madanul Fawaid_2004_D_UTSPBO_F.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mohamad Madanul Fawaid_2004_D_UTSPBO_F/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
